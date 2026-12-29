@@ -65,4 +65,4 @@ $results = Select-String $cfg -Pattern '^Se\w+\s*=' | ForEach-Object {
 $results | Format-Table -AutoSize
 
 # Export to CSV
-$results | Export-Csv "$env:TEMP\SecPrivUserRights.csv" -NoTypeInformation -Encoding UTF8
+$results | Export-Csv "C:\TEMP\SecPrivUserRights_$(hostname)_$(Get-Date -Format yyyyMMdd).csv" -NoTypeInformation -Encoding UTF8
