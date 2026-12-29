@@ -15,4 +15,6 @@ $mySids | ForEach-Object {
         }
     }
 } | Format-Table -AutoSize
-$results | Export-Csv "C:\Temp\SIDResults.csv" -NoTypeInformation
+
+# Export to CSV
+$results | Export-Csv "C:\Temp\SIDResults_$(hostname)_$(Get-Date -Format yyyyMMdd).csv" -NoTypeInformation
